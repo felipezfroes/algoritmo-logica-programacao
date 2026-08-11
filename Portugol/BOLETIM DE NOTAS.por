@@ -27,6 +27,12 @@ programa {
   //fazer a media
   media = (nota01 + nota02)/2
 
+  se (media >200 ou media <0)
+  {
+    escreva("Algo deu errado... Tente novamente")
+    retorne
+  }
+
   se (media >= 60 e media < 101){
     status = "aprovado"
   } senao se (media > 39 e media < 60){
